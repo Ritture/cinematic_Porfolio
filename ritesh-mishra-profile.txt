@@ -1,0 +1,8 @@
+RITESH MISHRA — ANDROID / MOBILE DEVELOPER
+Lucknow, India | +91 97928 71906 | ankii9792@gmail.com
+3+ years of mobile development; 4+ apps built, 3 live on Play Store, 15+ projects.
+Technosys Services Pvt. Ltd., Lucknow · March 2023–2026
+Kotlin, Java, Flutter, Dart, MVVM, Clean Architecture, Jetpack, Room DB, Sqflite, Retrofit, OkHttp, REST API, Firebase, Git, Provider, BLoC, Android Studio, VS Code and Play Store Console.
+Projects: Nipun Plus, Alankar Rajkiya Pragati, Parakh Madhyamik, Nipun Sameeksha, EdgeComputing, PS Attendance, Weather App, Clinic Management (in development).
+Education: B.Tech CSE, Kanpur Institute of Technology, 2023, 8.5/10 CGPA. Vikas Sarvoday Inter College, Basti, 10th (2017) 82%, 12th PCM (2019) 78%.
+Current focus: Jetpack Compose, KMP exploration, modern UI and clean architecture.

@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Ritesh Mishra — Android and Flutter developer. Explore my mobile apps, technical skills, career journey and contact information.">
+    <meta name="theme-color" content="#080d19">
+    <title>Ritesh Mishra | Android &amp; Flutter Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="room.css">
+    <style>
+        #milestone-panel {
+            position: relative;
+            overflow: hidden
+        }
+
+        #milestone-panel:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 3px;
+            background: var(--accent, #57dbbf);
+            width: var(--elapsed);
+            transition: width .1s linear
+        }
+
+        @media(max-width:550px) {
+            .milestone-buttons .iconbtn {
+                width: 33px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="progress" id="progress"></div>
+    <header class="header">
+        <nav class="container nav" aria-label="Primary navigation"><a href="index.html" class="logo"
+                title="Replay trailer"><span class="logoicon">RM<span>.</span></span><span>ritesh<span
+                        class="accent">.dev</span></span></a>
+            <div class="navlinks" id="navlinks"><a class="active" href="#home">Home</a><a href="#summary">About</a><a
+                    href="#projects">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a
+                    href="#journey">Journey</a><a href="#arcade">Chess &amp; Ludo</a></div>
+            <div class="navend"><button class="iconbtn search-trigger" aria-label="Open quick navigation"
+                    title="Quick navigation (Ctrl K)">⌕<kbd>Ctrl K</kbd></button><button id="theme" class="iconbtn"
+                    aria-label="Switch to light theme" title="Toggle theme">☀</button><a
+                    class="button primary small contact-nav" href="#contact">Let's talk</a><button class="iconbtn menu"
+                    id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks">☰</button></div>
+        </nav>
+    </header>
+    <main id="main">
+        <section id="home" class="hero container">
+            <div class="hero-copy">
+                <div class="availability"><span></span> Available for work <i></i> <span class="loc">Lucknow,
+                        India</span></div>
+                <p class="mono role-label">ANDROID · FLUTTER · MOBILE ENGINEERING</p>
+                <h1>Hi, I'm Ritesh.<br><span class="gradient">I build apps</span><br>that make an impact.</h1>
+                <p class="hero-desc">Mobile developer with over 3 years of experience crafting scalable,
+                    high-performance Android and Flutter applications. From architecture to the Play Store, I build with
+                    the user in mind.</p>
+                <div class="type-line"><span class="prompt">~/ritesh $</span> <span id="typed">Kotlin · Clean
+                        Architecture</span><span class="cursor">▋</span></div>
+                <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a
+                        class="button secondary" href="resume.html">View résumé</a><a href="#contact"
+                        class="quietlink">Hire me</a></div>
+                <div class="hero-links"><a class="playlink" href="#chess">♞ Play Chess</a><a class="playlink"
+                        href="#ludo">⚄ Play Ludo</a><a href="index.html?play">▷ Replay trailer</a><a
+                        href="mailto:ankii9792@gmail.com">✉ Email</a><a href="https://wa.me/919792871906"
+                        target="_blank" rel="noopener">◉ WhatsApp</a><a
+                        href="https://play.google.com/store/apps/details?id=com.technosys.prernanipunlakshya"
+                        target="_blank" rel="noopener">▷ Google Play</a></div>
+            </div>
+            <div class="hero-visual">
+                <div class="orbit one"></div>
+                <div class="orbit two"></div>
+                <div class="orbit three"></div>
+                <div class="portrait-frame">
+                    <div class="portrait-top"><span><b></b><b></b><b></b></span><span
+                            class="mono">developer.profile</span></div><img src="ritesh.jpeg"
+                        alt="Ritesh Mishra — portfolio illustration" width="896" height="1200" fetchpriority="high">
+                    <div class="portrait-bottom">
+                        <div><strong>Ritesh Mishra</strong><small>Mobile Application Developer</small></div><span
+                            class="portrait-mark">&lt;/&gt;</span>
+                    </div>
+                </div>
+                <div class="float f-one"><b>KT</b><span>Kotlin<small>Native Android</small></span></div>
+                <div class="float f-two"><b>F</b><span>Flutter<small>Cross-platform</small></span></div>
+                <div class="float f-three"><b>DB</b><span>Room &amp; APIs<small>Reliable data</small></span></div>
+                <div class="float f-four"><b>✓</b><span>MVVM<small>Clean architecture</small></span></div>
+                <div class="visual-caption"><span>LOCAL TIME (IST)</span><strong id="clock">—</strong><span
+                        id="local-date">—</span></div>
+            </div>
+        </section>
+        <div class="container stats" aria-label="Career statistics">
+            <div><b>4<span>+</span></b><small>Apps built</small></div>
+            <div><b>3</b><small>Live on Google Play</small></div>
+            <div><b>15<span>+</span></b><small>Projects</small></div>
+            <div><b>3<span>+</span></b><small>Years of experience</small></div>
+        </div>
+        <section id="summary" class="section container">
+            <div class="section-intro">
+                <div>
+                    <p class="eyebrow">About me</p>
+                    <h2>More than just<br><span class="gradient">writing code.</span></h2>
+                </div>
+                <p class="section-description">A hands-on approach to mobile engineering, from a first brief to a
+                    finished product.</p>
+            </div>
+            <div class="about-grid">
+                <div class="card about-copy">
+                    <div class="mini-head"><span class="mono accent">developer.json</span><span
+                            class="mono muted">PROFILE</span></div>
+                    <h3>Good day, I'm Ritesh Mishra.</h3>
+                    <p>Originally from Basti and now based in Lucknow, I specialize in native Android development with
+                        Java and Kotlin, MVVM and clean coding principles, alongside Flutter and Dart.</p>
+                    <p>I graduated in Computer Science from Kanpur Institute of Technology in 2023. At Technosys
+                        Services Pvt. Ltd., I independently developed four applications from scratch, with three
+                        reaching Google Play.</p>
+                    <p>My work includes understanding requirements, integrating APIs, designing user interfaces,
+                        handling local data, testing, deployment and maintaining production apps.</p>
+                    <div class="mini-tags"><span>End-to-end ownership</span><span>Client
+                            communication</span><span>Production delivery</span></div>
+                </div>
+                <div class="card terminal">
+                    <div class="terminal-top"><span><i></i><i></i><i></i></span><strong
+                            class="mono">ritesh@portfolio:~</strong></div>
+                    <div class="terminal-out" id="terminal-out" aria-live="polite">
+                        <p class="terminal-command">$ whoami</p>
+                        <p><b>Ritesh Mishra</b> · Android / Flutter Developer</p>
+                        <p class="terminal-command">$ cat focus.txt</p>
+                        <p>Clean architecture, offline-first experiences, thoughtful UI, reliable APIs.</p>
+                        <p class="terminal-command">$ help</p>
+                        <p>Choose a command below or enter <b>help</b>.</p>
+                    </div>
+                    <div class="terminal-chips"><button data-command="skills">skills</button><button
+                            data-command="projects">projects</button><button
+                            data-command="experience">experience</button><button data-command="contact">contact</button>
+                    </div>
+                    <form id="terminal-form"><label for="command" class="prompt">$</label><input id="command"
+                            autocomplete="off" placeholder="Type a command..." aria-label="Terminal command"><button
+                            aria-label="Run command">Run</button></form>
+                </div>
+            </div>
+        </section>
+        <section id="projects" class="section container">
+            <div class="section-intro">
+                <div>
+                    <p class="eyebrow">Featured projects</p>
+                    <h2>Real apps.<br><span class="gradient">Real-world impact.</span></h2>
+                </div>
+                <p class="section-description">Selected Android applications, education and public-service projects,
+                    plus personal cross-platform work.</p>
+            </div>
+            <div class="filterbar">
+                <div class="filters" aria-label="Project filters"><button aria-pressed="true" data-filter="all">All
+                        work</button><button aria-pressed="false" data-filter="featured">Play Store</button><button
+                        aria-pressed="false" data-filter="android">Android</button><button aria-pressed="false"
+                        data-filter="flutter">Flutter</button></div><span id="project-count" class="mono muted">8
+                    projects</span>
+            </div>
+            <div class="project-grid">
+                <article class="project" data-kind="featured android">
+                    <div class="project-art edu">
+                        <div class="art-label">ASSESSMENT · ANDROID</div>
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-top"><span>Nipun Plus</span><span>•••</span></div>
+                            <div class="phone-label">Learning assessment</div>
+                            <div class="fake-card"><b>Foundational literacy</b>
+                                <div class="bar"><i style="width:72%"></i></div><small>Assessment overview</small>
+                            </div>
+                            <div class="fake-row"><span>✓</span><i></i></div>
+                            <div class="fake-row"><span>✓</span><i></i></div>
+                            <div class="phone-button">Continue assessment</div>
+                        </div><span class="mock-label">Illustrative preview</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta"><span class="live">● Live on Google Play</span><span>500K+
+                                downloads*</span></div>
+                        <h3>Nipun Plus App</h3>
+                        <p>Student assessment app supporting foundational learning and numeracy.</p>
+                        <div class="mini-tags"><span>Java</span><span>MVVM</span><span>REST API</span></div>
+                        <div class="project-actions"><button class="text-action" data-project="nipun">Project
+                                details</button><a class="button mini"
+                                href="https://play.google.com/store/apps/details?id=com.technosys.prernanipunlakshya"
+                                target="_blank" rel="noopener">Google Play</a></div>
+                    </div>
+                </article>
+                <article class="project" data-kind="featured android">
+                    <div class="project-art green">
+                        <div class="art-label">FINANCIAL PROGRESS · ANDROID</div>
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-top"><span>Alankar</span><span>•••</span></div>
+                            <div class="phone-label">School progress</div>
+                            <div class="fake-card"><b>Infrastructure overview</b>
+                                <div class="chartbars"><i style="height:40%"></i><i style="height:68%"></i><i
+                                        style="height:48%"></i><i style="height:88%"></i><i style="height:75%"></i>
+                                </div><small>Progress tracking</small>
+                            </div>
+                            <div class="fake-row"><span>₹</span><i></i></div>
+                            <div class="phone-button">View report</div>
+                        </div><span class="mock-label">Illustrative preview</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta"><span class="live">● Live on Google Play</span><span>Government
+                                schools</span></div>
+                        <h3>Alankar Rajkiya Pragati</h3>
+                        <p>Mobile tracking for the financial and infrastructure progress of government schools.</p>
+                        <div class="mini-tags"><span>Kotlin</span><span>MVVM</span><span>Retrofit</span></div>
+                        <div class="project-actions"><button class="text-action" data-project="alankar">Project
+                                details</button><a class="button mini"
+                                href="https://play.google.com/store/apps/details?id=com.technosys.physicalprogressmadhyamik"
+                                target="_blank" rel="noopener">Google Play</a></div>
+                    </div>
+                </article>
+                <article class="project" data-kind="featured android">
+                    <div class="project-art violet">
+                        <div class="art-label">SCHOOL SURVEY · ANDROID</div>
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-top"><span>Parakh</span><span>•••</span></div>
+                            <div class="phone-label">School inspection</div>
+                            <div class="fake-card"><b>Inspection checklist</b>
+                                <div class="checkline">✓ School information</div>
+                                <div class="checkline">✓ Facility review</div>
+                                <div class="checkline">○ Survey details</div>
+                            </div>
+                            <div class="fake-row"><span>↻</span><i></i></div>
+                            <div class="phone-button">Save inspection</div>
+                        </div><span class="mock-label">Illustrative preview</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta"><span class="live">● Live on Google
+                                Play</span><span>Offline-first</span></div>
+                        <h3>Parakh Madhyamik</h3>
+                        <p>School inspection, survey and monitoring application for officials.</p>
+                        <div class="mini-tags"><span>Kotlin</span><span>MVVM</span><span>Offline-first</span></div>
+                        <div class="project-actions"><button class="text-action" data-project="parakh">Project
+                                details</button><a class="button mini"
+                                href="https://play.google.com/store/apps/details?id=com.technosys.parakhmadyamick"
+                                target="_blank" rel="noopener">Google Play</a></div>
+                    </div>
+                </article>
+                <article class="project compact" data-kind="android">
+                    <div class="compact-art"><span>NS</span></div>
+                    <div class="project-body">
+                        <div class="project-meta">ANDROID · EDUCATION</div>
+                        <h3>Nipun Sameeksha</h3>
+                        <p>Education-related native Android app experience.</p>
+                        <div class="mini-tags"><span>Android</span><span>Education</span></div>
+                    </div>
+                </article>
+                <article class="project compact" data-kind="android">
+                    <div class="compact-art"><span>EC</span></div>
+                    <div class="project-body">
+                        <div class="project-meta">ANDROID</div>
+                        <h3>EdgeComputing</h3>
+                        <p>Professional mobile application development work.</p>
+                        <div class="mini-tags"><span>Android</span><span>Mobile</span></div>
+                    </div>
+                </article>
+                <article class="project compact" data-kind="android">
+                    <div class="compact-art"><span>✓</span></div>
+                    <div class="project-body">
+                        <div class="project-meta">ANDROID · ATTENDANCE</div>
+                        <h3>PS Attendance</h3>
+                        <p>Mobile attendance-related functionality and application updates.</p>
+                        <div class="mini-tags"><span>Android</span><span>Attendance</span></div>
+                    </div>
+                </article>
+                <article class="project compact" data-kind="flutter">
+                    <div class="compact-art"><span>+</span></div>
+                    <div class="project-body">
+                        <div class="project-meta">FLUTTER · IN DEVELOPMENT</div>
+                        <h3>Clinic Management</h3>
+                        <p>Personal app concept for patient visits, records and reports.</p>
+                        <div class="mini-tags"><span>Flutter</span><span>Dart</span><span>Healthcare</span></div>
+                    </div>
+                </article>
+                <article class="project compact" data-kind="flutter">
+                    <div class="compact-art"><span>☀</span></div>
+                    <div class="project-body">
+                        <div class="project-meta">FLUTTER · IOS</div>
+                        <h3>Weather App</h3>
+                        <p>Cross-platform weather interface and state management.</p>
+                        <div class="mini-tags"><span>Provider</span><span>BLoC</span></div>
+                    </div>
+                </article>
+            </div>
+            <p class="footnote">*Nipun Plus download count from its Google Play listing, checked December 2026. Preview
+                mockups are illustrative, not production screenshots.</p>
+        </section>
+        <section id="skills" class="section container">
+            <div class="section-intro">
+                <div>
+                    <p class="eyebrow">Technical prowess</p>
+                    <h2>Tools I use.<br><span class="gradient">Systems I build.</span></h2>
+                </div>
+                <p class="section-description">A mobile-focused stack spanning UI, architecture, persistence,
+                    integration and release tooling.</p>
+            </div>
+            <div class="skill-grid">
+                <article class="card skill">
+                    <div class="skill-symbol">⌘</div>
+                    <h3>Mobile development</h3>
+                    <p>Native and cross-platform apps.</p>
+                    <div class="mini-tags"><span>Android (Kotlin / Java)</span><span>Flutter (Dart)</span><span>Jetpack
+                            Components</span><span>MVVM</span><span>Clean Architecture</span><span>Jetpack
+                            Compose</span></div>
+                </article>
+                <article class="card skill">
+                    <div class="skill-symbol">DB</div>
+                    <h3>Databases &amp; APIs</h3>
+                    <p>Reliable online and offline data.</p>
+                    <div class="mini-tags"><span>Room DB</span><span>Sqflite</span><span>REST
+                            APIs</span><span>Retrofit</span><span>OkHttp</span><span>Firebase</span><span>SQLite</span>
+                    </div>
+                </article>
+                <article class="card skill">
+                    <div class="skill-symbol">⇄</div>
+                    <h3>Tools &amp; state</h3>
+                    <p>Maintainable workflows and state.</p>
+                    <div class="mini-tags"><span>Provider</span><span>BLoC</span><span>Git &amp;
+                            GitHub</span><span>Android Studio</span><span>VS Code</span><span>Play Store
+                            Console</span><span>Coroutines</span><span>Hilt</span><span>Dagger</span></div>
+                </article>
+                <article class="card skill languages">
+                    <div class="skill-symbol">{ }</div>
+                    <h3>Programming languages</h3>
+                    <div class="language"><b>Kotlin</b><span>Expert</span>
+                        <div><i style="width:95%"></i></div>
+                    </div>
+                    <div class="language"><b>Java</b><span>Advanced</span>
+                        <div><i style="width:83%"></i></div>
+                    </div>
+                    <div class="language"><b>Dart</b><span>Advanced</span>
+                        <div><i style="width:80%"></i></div>
+                    </div>
+                    <div class="language"><b>C/C++</b><span>Intermediate</span>
+                        <div><i style="width:61%"></i></div>
+                    </div>
+                    <p class="footnote">Self-assessed proficiency</p>
+                </article>
+            </div>
+        </section>
+        <section id="experience" class="section container">
+            <div class="section-intro">
+                <div>
+                    <p class="eyebrow">Work experience</p>
+                    <h2>Built for <span class="gradient">production.</span></h2>
+                </div>
+                <p class="section-description">Taking responsibility for the complete application lifecycle.</p>
+            </div>
+            <div class="experience-card card">
+                <div class="company">
+                    <div class="company-logo">T<span>.</span></div>
+                    <p class="mono accent">MAR 2023 – 2026 · FULL-TIME</p>
+                    <h3>Android Developer</h3><strong>Technosys Services Pvt. Ltd.</strong>
+                    <p class="muted">Lucknow, Uttar Pradesh</p>
+                    <div class="experience-metrics">
+                        <div><b>4</b><span>Apps from scratch</span></div>
+                        <div><b>40%</b><span>Reported bug-rate reduction</span></div>
+                    </div>
+                </div>
+                <div class="responsibilities">
+                    <h3>What I delivered</h3>
+                    <ul>
+                        <li><b>End-to-end delivery</b><span>Developed four production Android/Flutter apps from scratch,
+                                with three published on Google Play.</span></li>
+                        <li><b>Architecture &amp; maintainability</b><span>Used MVVM and Clean Architecture, with a 40%
+                                reduction in bugs reported in my original portfolio.</span></li>
+                        <li><b>Seamless data integration</b><span>Integrated REST APIs, Room and Sqflite for efficient
+                                persistence.</span></li>
+                        <li><b>Production lifecycle</b><span>Managed Play Store releases, crash reports, analytics,
+                                client demos and app maintenance.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="journey" class="section container">
+            <div class="section-intro">
+                <div>
+                    <p class="eyebrow">Career highway</p>
+                    <h2>Every milestone.<br><span class="gradient">A new chapter.</span></h2>
+                </div>
+                <p class="section-description">From school in Basti to modern mobile development. The stops advance
+                    automatically. Pause or pick a year to explore.</p>
+            </div>
+            <div class="journey-track" role="tablist" aria-label="Career milestones"><button role="tab"
+                    aria-selected="true" aria-controls="milestone-panel" data-year="2017" id="tab-2017">2017<small>High
+                        School</small></button><button role="tab" aria-selected="false" aria-controls="milestone-panel"
+                    data-year="2019" id="tab-2019">2019<small>Intermediate</small></button><button role="tab"
+                    aria-selected="false" aria-controls="milestone-panel" data-year="2023"
+                    id="tab-2023">2023<small>B.Tech CSE</small></button><button role="tab" aria-selected="false"
+                    aria-controls="milestone-panel" data-year="mar2023" id="tab-mar2023">Mar
+                    2023<small>Technosys</small></button><button role="tab" aria-selected="false"
+                    aria-controls="milestone-panel" data-year="2024"
+                    id="tab-2024">2024<small>Flutter</small></button><button role="tab" aria-selected="false"
+                    aria-controls="milestone-panel" data-year="2026"
+                    id="tab-2026">2026<small>Modernization</small></button></div>
+            <div class="card milestone" id="milestone-panel" role="tabpanel" aria-labelledby="tab-2017">
+                <div class="milestone-year" id="milestone-year">2017</div>
+                <div>
+                    <p class="eyebrow" id="milestone-label">First step</p>
+                    <h3 id="milestone-title">High School</h3>
+                    <p id="milestone-text">Vikas Sarvoday Inter College, Basti — completed Class 10 with 82% marks.</p>
+                    <div class="mini-tags" id="milestone-tags"><span>82%</span><span>Basti</span></div>
+                </div>
+                <div class="milestone-buttons"><button id="play-journey" class="iconbtn"
+                        aria-label="Pause journey">Ⅱ</button><button id="prev-year" class="iconbtn"
+                        aria-label="Previous milestone">‹</button><button id="next-year" class="iconbtn"
+                        aria-label="Next milestone">›</button></div>
+            </div>
+            <div class="all-journey" id="journey-print"></div>
+        </section>
+        <section class="container section" id="arcade">
+            <div class="gameIntro">
+                <p class="eyebrow">Game room</p>
+                <h2>Chess <span class="gradient">&amp; Ludo</span></h2>
+                <p>Challenge the computer or play with a friend on this device.</p>
+                <div class="switch"><button data-board="chess">♞ Chess</button><button data-board="ludo">⚄ Ludo</button>
+                </div>
+            </div>
+            <div id="tabletop"></div>
+        </section>
+        <section id="contact" class="section container">
+            <div class="contact-card">
+                <div>
+                    <p class="eyebrow">Let's connect</p>
+                    <h2>Have something<br><span class="gradient">in mind?</span></h2>
+                    <p>I'm actively looking for new mobile development opportunities. Let's build something amazing
+                        together.</p>
+                    <div class="hero-actions"><a class="button primary" href="mailto:ankii9792@gmail.com">Send me an
+                            email</a><a class="button secondary" href="https://wa.me/919792871906" target="_blank"
+                            rel="noopener">WhatsApp me</a></div>
+                </div>
+                <div class="contact-lines">
+                    <div><span class="contact-icon">✉</span>
+                        <div><small>Email</small><a href="mailto:ankii9792@gmail.com">ankii9792@gmail.com</a></div>
+                        <button class="iconbtn" id="copy-email" aria-label="Copy email">⧉</button>
+                    </div>
+                    <div><span class="contact-icon">☎</span>
+                        <div><small>Phone / WhatsApp</small><a href="tel:+919792871906">+91 97928 71906</a></div><button
+                            class="iconbtn" id="copy-phone" aria-label="Copy phone">⧉</button>
+                    </div>
+                    <div><span class="contact-icon">⌖</span>
+                        <div><small>Hometown</small><a
+                                href="https://www.google.com/maps/search/?api=1&query=Basti%2C+Uttar+Pradesh+272190%2C+India"
+                                target="_blank" rel="noopener">Basti, UP – 272190</a></div>
+                    </div>
+                    <div><span class="contact-icon">◷</span>
+                        <div><small>Based in Lucknow</small><span id="contact-time">Local time (IST)</span></div><a
+                            class="quietlink" href="https://www.google.com/search?q=Lucknow+weather" target="_blank"
+                            rel="noopener">Weather</a>
+                    </div>
+                </div>
+            </div>
+            <div class="thanks"><span>♥</span>
+                <p>Thank you for taking the time to explore my work.</p><strong>— Ritesh Mishra</strong>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="logo" title="Replay trailer"><span
+                        class="logoicon">RM<span>.</span></span><span>ritesh<span class="accent">.dev</span></span></a>
+                <p>Mobile application developer specializing in Android and Flutter.</p>
+            </div>
+            <div><strong>Quick links</strong><a href="#summary">About</a><a href="#projects">Projects</a><a
+                    href="#skills">Skills</a><a href="#experience">Experience</a><a href="#journey">Journey</a><a
+                    href="#arcade">Chess &amp; Ludo</a></div>
+            <div><strong>Expertise</strong><span>Android (Kotlin/Java)</span><span>Flutter &amp; Dart</span><span>Room
+                    DB &amp; Firebase</span></div>
+            <div><strong>Connect</strong><a href="mailto:ankii9792@gmail.com">Email</a><a
+                    href="https://wa.me/919792871906" target="_blank" rel="noopener">WhatsApp</a><a
+                    href="resume.html">Résumé</a></div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 Ritesh Mishra · Mobile Application Developer</span><a
+                href="#home">Back to top ↑</a></div>
+    </footer>
+    <dialog id="project-dialog" aria-labelledby="detail-title">
+        <div class="dialog-head">
+            <p class="eyebrow">Project overview</p><button class="iconbtn close-dialog"
+                aria-label="Close project details">×</button>
+        </div>
+        <h2 id="detail-title"></h2>
+        <div id="detail-tags" class="mini-tags"></div>
+        <p id="detail-text"></p><a id="detail-link" class="button primary" target="_blank" rel="noopener">View on Google
+            Play</a>
+    </dialog>
+    <dialog id="quick-dialog" aria-labelledby="quick-title">
+        <div class="dialog-head">
+            <h3 id="quick-title">Quick navigation</h3><button class="iconbtn close-dialog"
+                aria-label="Close navigation">×</button>
+        </div><input id="quick-search" placeholder="Search sections..." aria-label="Search sections">
+        <div id="quick-items"><a href="#home">Home</a><a href="#summary">About / Professional summary</a><a
+                href="#projects">Featured projects</a><a href="#skills">Technical skills</a><a href="#experience">Work
+                experience</a><a href="#journey">Career journey</a><a href="#arcade">Chess &amp; Ludo</a><a
+                href="#contact">Contact</a><a href="resume.html">Résumé</a></div>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite" id="toast"></div>
+    <script src="route.js"></script>
+    <script src="app.js"></script>
+    <script type="module" src="room.js"></script>
+</body>
+
+</html>
